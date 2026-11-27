@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SmartStandards.EndpointDiscovery.Registry</id>
+    <version>0.1.0</version>
+    <title>EndpointDiscovery - Registry Service</title>
+    <authors>SmartStandards</authors>
+    <owners>(public domain)</owners>
+    <copyright>SmartStandards</copyright>
+    <description>Adds an EndpointRegistry Service to your asp.net webapi</description>
+    <tags>ServiceRegistry URL Resolving WebService</tags>
+    <!-- https://spdx.org/licenses/ -->
+    <license type="expression">GPL-3.0-only</license>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <icon>PackageIcon.png</icon>
+    <projectUrl>https://github.com/SmartStandards/EndpointDiscovery</projectUrl>
+    <dependencies>
+      <group targetFramework="net8.0">
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <!-- https://docs.microsoft.com/en-us/nuget/create-packages/creating-a-package#from-a-convention-based-working-directory -->
+    <file src="PackageIcon.png" target="" />
+		<!-- .NET 8.0 -->
+		<file src="dist\bin-net8.0\SmartStandards.EndpointDiscovery.Registry.dll" target="lib/net8.0" />
+		<file src="dist\bin-net8.0\SmartStandards.EndpointDiscovery.Registry.xml" target="lib/net8.0" />
+		<file src="dist\bin-net8.0\SmartStandards.EndpointDiscovery.Registry.pdb" target="lib/net8.0" />
+	</files>
+</package>

@@ -1,0 +1,146 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\doc\changelog.md = ..\doc\changelog.md
+		..\readme.md = ..\readme.md
+		SmartStandards.EndpointDiscovery.nuspec = SmartStandards.EndpointDiscovery.nuspec
+		SmartStandards.EndpointDiscovery.ApiCatalog.AspNetCore.nuspec = SmartStandards.EndpointDiscovery.ApiCatalog.AspNetCore.nuspec
+		SmartStandards.EndpointDiscovery.ApiCatalog.nuspec = SmartStandards.EndpointDiscovery.ApiCatalog.nuspec
+		SmartStandards.EndpointDiscovery.Registry.nuspec = SmartStandards.EndpointDiscovery.Registry.nuspec
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E03923A4-0CB8-4664-8EA7-533D745779CE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Targets", "Targets", "{617CE470-F951-4B40-BF00-FB9F23946F0D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{F6F8DE7E-AE6C-47DB-8405-F9C51F726609}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "EndpointDiscovery", "src\AddressResolving\EndpointDiscovery.shproj", "{CF0A161A-99BA-4F01-AF5E-16C6FCBC85AE}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "EndpointDiscovery.ApiCatalog", "src\AddressResolving.Announcement\EndpointDiscovery.ApiCatalog.shproj", "{EA8B3EF7-5460-42C0-A5B0-28988A97D363}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.net8.0", "src\AddressResolving.net8.0\AddressResolving.net8.0.csproj", "{9B4EADDF-E19F-3D64-30BA-A448BDF75B10}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.net48", "src\AddressResolving.net48\AddressResolving.net48.csproj", "{51B4B2EC-583D-4236-8E72-6517FCDEEFE8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.Announcement.net8.0", "src\AddressResolving.Announcement.net8.0\AddressResolving.Announcement.net8.0.csproj", "{2816E37F-BE25-1495-8786-5EA7731929A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.Announcement.net48", "src\AddressResolving.Announcement.net48\AddressResolving.Announcement.net48.csproj", "{014D903F-03C9-4E1C-8731-9EF8F48738C1}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "EndpointDiscovery.ApiCatalog.AspNetCore", "src\AddressResolving.Announcement.AspNetCore\EndpointDiscovery.ApiCatalog.AspNetCore.shproj", "{CF0A161A-99BA-4F01-AF5E-16C6FCBC95AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.AspNetCore.net8.0", "src\AddressResolving.Announcement.AspNetCore.net8.0\AddressResolving.AspNetCore.net8.0.csproj", "{1AC76D07-E2E1-39BE-3C39-B843660DD445}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EndpointDiscovery.Registry.WebApi", "src\AddressResolving.CatalogService.WebApi\EndpointDiscovery.Registry.WebApi.csproj", "{33001F72-58FD-323B-C0C8-98282459898C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Registry Service (PoC)", "Registry Service (PoC)", "{72A67B37-CC7D-44F8-8A78-B2AF5D0B08D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EndpointDiscovery.Tests", "test\AddressResolving.Tests\EndpointDiscovery.Tests.csproj", "{D8462651-0D32-639C-706D-3E04DF747F75}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "demo", "demo", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.DemoClient", "test\AddressResolving.DemoClient\AddressResolving.DemoClient.csproj", "{46CA88C5-2576-5D4D-29FA-6DAB68DCC341}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.DemoContract", "test\AddressResolving.DemoContract\AddressResolving.DemoContract.csproj", "{597A36E1-B7DE-2A7D-B7E4-7A89F364FDE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.DemoPaticipantA", "test\AddressResolving.DemoPaticipantA\AddressResolving.DemoPaticipantA.csproj", "{FFA1C073-E30C-5290-BE4C-C770418A92C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AddressResolving.DemoPaticipantB", "test\AddressResolving.DemoPaticipantB\AddressResolving.DemoPaticipantB.csproj", "{FC5BD6D9-E3AD-0D4D-C281-C46A112751F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EndpointDiscovery.Registry", "src\AddressResolving.CatalogService\EndpointDiscovery.Registry.csproj", "{6B6E71E4-EAF2-6A2C-F774-E01DC8B8BCEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B4EADDF-E19F-3D64-30BA-A448BDF75B10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B4EADDF-E19F-3D64-30BA-A448BDF75B10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B4EADDF-E19F-3D64-30BA-A448BDF75B10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B4EADDF-E19F-3D64-30BA-A448BDF75B10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51B4B2EC-583D-4236-8E72-6517FCDEEFE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51B4B2EC-583D-4236-8E72-6517FCDEEFE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51B4B2EC-583D-4236-8E72-6517FCDEEFE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51B4B2EC-583D-4236-8E72-6517FCDEEFE8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2816E37F-BE25-1495-8786-5EA7731929A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2816E37F-BE25-1495-8786-5EA7731929A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2816E37F-BE25-1495-8786-5EA7731929A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2816E37F-BE25-1495-8786-5EA7731929A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{014D903F-03C9-4E1C-8731-9EF8F48738C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{014D903F-03C9-4E1C-8731-9EF8F48738C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{014D903F-03C9-4E1C-8731-9EF8F48738C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{014D903F-03C9-4E1C-8731-9EF8F48738C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AC76D07-E2E1-39BE-3C39-B843660DD445}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AC76D07-E2E1-39BE-3C39-B843660DD445}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AC76D07-E2E1-39BE-3C39-B843660DD445}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AC76D07-E2E1-39BE-3C39-B843660DD445}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33001F72-58FD-323B-C0C8-98282459898C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33001F72-58FD-323B-C0C8-98282459898C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33001F72-58FD-323B-C0C8-98282459898C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33001F72-58FD-323B-C0C8-98282459898C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8462651-0D32-639C-706D-3E04DF747F75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8462651-0D32-639C-706D-3E04DF747F75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8462651-0D32-639C-706D-3E04DF747F75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8462651-0D32-639C-706D-3E04DF747F75}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46CA88C5-2576-5D4D-29FA-6DAB68DCC341}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46CA88C5-2576-5D4D-29FA-6DAB68DCC341}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46CA88C5-2576-5D4D-29FA-6DAB68DCC341}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46CA88C5-2576-5D4D-29FA-6DAB68DCC341}.Release|Any CPU.Build.0 = Release|Any CPU
+		{597A36E1-B7DE-2A7D-B7E4-7A89F364FDE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{597A36E1-B7DE-2A7D-B7E4-7A89F364FDE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{597A36E1-B7DE-2A7D-B7E4-7A89F364FDE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{597A36E1-B7DE-2A7D-B7E4-7A89F364FDE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFA1C073-E30C-5290-BE4C-C770418A92C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFA1C073-E30C-5290-BE4C-C770418A92C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFA1C073-E30C-5290-BE4C-C770418A92C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFA1C073-E30C-5290-BE4C-C770418A92C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC5BD6D9-E3AD-0D4D-C281-C46A112751F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC5BD6D9-E3AD-0D4D-C281-C46A112751F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC5BD6D9-E3AD-0D4D-C281-C46A112751F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC5BD6D9-E3AD-0D4D-C281-C46A112751F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B6E71E4-EAF2-6A2C-F774-E01DC8B8BCEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B6E71E4-EAF2-6A2C-F774-E01DC8B8BCEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B6E71E4-EAF2-6A2C-F774-E01DC8B8BCEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B6E71E4-EAF2-6A2C-F774-E01DC8B8BCEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{617CE470-F951-4B40-BF00-FB9F23946F0D} = {E03923A4-0CB8-4664-8EA7-533D745779CE}
+		{CF0A161A-99BA-4F01-AF5E-16C6FCBC85AE} = {E03923A4-0CB8-4664-8EA7-533D745779CE}
+		{EA8B3EF7-5460-42C0-A5B0-28988A97D363} = {E03923A4-0CB8-4664-8EA7-533D745779CE}
+		{9B4EADDF-E19F-3D64-30BA-A448BDF75B10} = {617CE470-F951-4B40-BF00-FB9F23946F0D}
+		{51B4B2EC-583D-4236-8E72-6517FCDEEFE8} = {617CE470-F951-4B40-BF00-FB9F23946F0D}
+		{2816E37F-BE25-1495-8786-5EA7731929A4} = {617CE470-F951-4B40-BF00-FB9F23946F0D}
+		{014D903F-03C9-4E1C-8731-9EF8F48738C1} = {617CE470-F951-4B40-BF00-FB9F23946F0D}
+		{CF0A161A-99BA-4F01-AF5E-16C6FCBC95AE} = {E03923A4-0CB8-4664-8EA7-533D745779CE}
+		{1AC76D07-E2E1-39BE-3C39-B843660DD445} = {617CE470-F951-4B40-BF00-FB9F23946F0D}
+		{33001F72-58FD-323B-C0C8-98282459898C} = {72A67B37-CC7D-44F8-8A78-B2AF5D0B08D9}
+		{72A67B37-CC7D-44F8-8A78-B2AF5D0B08D9} = {E03923A4-0CB8-4664-8EA7-533D745779CE}
+		{D8462651-0D32-639C-706D-3E04DF747F75} = {F6F8DE7E-AE6C-47DB-8405-F9C51F726609}
+		{46CA88C5-2576-5D4D-29FA-6DAB68DCC341} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{597A36E1-B7DE-2A7D-B7E4-7A89F364FDE3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FFA1C073-E30C-5290-BE4C-C770418A92C2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FC5BD6D9-E3AD-0D4D-C281-C46A112751F0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{6B6E71E4-EAF2-6A2C-F774-E01DC8B8BCEC} = {72A67B37-CC7D-44F8-8A78-B2AF5D0B08D9}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {154C2EA7-9FA2-44D9-9DFF-46CAC68C269E}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		src\AddressResolving.Announcement\AddressResolving.Announcement.projitems*{014d903f-03c9-4e1c-8731-9ef8f48738c1}*SharedItemsImports = 4
+		src\AddressResolving.Announcement.AspNetCore\AddressResolving.AspNetCore.projitems*{1ac76d07-e2e1-39be-3c39-b843660dd445}*SharedItemsImports = 5
+		src\AddressResolving.Announcement\AddressResolving.Announcement.projitems*{2816e37f-be25-1495-8786-5ea7731929a4}*SharedItemsImports = 5
+		src\AddressResolving\AddressResolving.projitems*{51b4b2ec-583d-4236-8e72-6517fcdeefe8}*SharedItemsImports = 4
+		src\AddressResolving\AddressResolving.projitems*{9b4eaddf-e19f-3d64-30ba-a448bdf75b10}*SharedItemsImports = 5
+		src\AddressResolving\AddressResolving.projitems*{cf0a161a-99ba-4f01-af5e-16c6fcbc85ae}*SharedItemsImports = 13
+		src\AddressResolving.Announcement.AspNetCore\AddressResolving.AspNetCore.projitems*{cf0a161a-99ba-4f01-af5e-16c6fcbc95ae}*SharedItemsImports = 13
+		src\AddressResolving.Announcement\AddressResolving.Announcement.projitems*{ea8b3ef7-5460-42c0-a5b0-28988a97d363}*SharedItemsImports = 13
+	EndGlobalSection
+EndGlobal

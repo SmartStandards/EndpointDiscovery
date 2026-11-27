@@ -1,0 +1,70 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <BaseOutputPath>..\..\dist\bin-net8.0</BaseOutputPath>
+    <AssemblyName>AddressResolving.DemoClient</AssemblyName>
+    <Title>AddressResolving.DemoClient</Title>
+    <ApplicationIcon>appicon.ico</ApplicationIcon>
+    <IsPublishable>False</IsPublishable>
+    <PackageId>AddressResolving.DemoClient</PackageId>
+    <Authors>SmartStandards</Authors>
+    <Company>SmartStandards</Company>
+    <Product>AddressResolving</Product>
+    <Platforms>AnyCPU</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="appicon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FUSE-fx.DynDB-JSONfs" Version="0.1.2" />
+    <PackageReference Include="FUSE-fx.RepositoryContract" Version="0.9.2" />
+    <PackageReference Include="FUSE-fx.WinForms" Version="0.2.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="SmartStandards.AuthTokenHandling" Version="5.0.5" />
+    <PackageReference Include="SmartStandards.Logging" Version="3.3.1" />
+    <PackageReference Include="UJMW.DynamicClient" Version="5.3.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AddressResolving.Announcement.net8.0\AddressResolving.Announcement.net8.0.csproj" />
+    <ProjectReference Include="..\..\src\AddressResolving.net8.0\AddressResolving.net8.0.csproj" />
+    <ProjectReference Include="..\AddressResolving.DemoContract\AddressResolving.DemoContract.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <OutputPath>..\..\dist\bin-net8.0\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <NoWarn>1701;1702;1591</NoWarn>
+    <DefineConstants>TRACE;DEBUG;NET5</DefineConstants>
+    <Optimize>False</Optimize>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <OutputPath>..\..\dist\bin-net8.0\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <NoWarn>1701;1702;1591</NoWarn>
+    <DefineConstants>TRACE;NET5</DefineConstants>
+    <Optimize>True</Optimize>
+  </PropertyGroup>
+  
+</Project>
